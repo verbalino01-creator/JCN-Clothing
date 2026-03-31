@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | Secure Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+           <div id="login-card" class="card">
+        <div class="header">
+            <h1>ADMIN LOGIN</h1>
+            <p>Enter Username & Password</p>
+        </div>
+        
+        <div id="error-message" class="error-box">Invalid credentials. Try Again.</div>
+
+        <form id="login-form">
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="username" required>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="password" required>
+            </div>
+            <button type="submit" class="gold-btn">LOGIN</button>
+        </form>
+        
+    </div> <div id="dashboard" class="dashboard-wrapper hidden">
+        <aside class="sidebar">
+            <div class="sidebar-brand"><span class="gold-text">ADMIN</span>PANEL</div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-tab="overview">DASHBOARD</a>
+                <a href="#" class="nav-item">Product Management</a>
+                <a href="#" class="nav-item">Design Approval</a>
+                <a href="#" class="nav-item">Order Processing</a>
+                <a href="#" class="nav-item">Inventory</a>
+                <a href="#" class="nav-item">Transaction History</a>
+                <a href="#" class="nav-item">Pending Customers</a>
+            </nav>
+            <button onclick="logout()" class="logout-btn">LOGOUT</button>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h2>Command Center</h2>
+
+                <div class="header-logo-container">
+            <img src="logo" alt="JCN Apparel & Clothing Logo" class="header-logo">
+        </div>
+            </header>
+            </main>
+    <script src="script.js"></script>
+</body>
+</html>

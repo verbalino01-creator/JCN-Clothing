@@ -1,0 +1,215 @@
+:root {
+    --black: #0a0a0a;
+    --dark-grey: #1a1a1a;
+    --gold: #d4af37;
+    --gold-hover: #f9e076;
+    --white: #ffffff;
+    --error: #ff4d4d;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: var(--black);
+    color: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.card {
+    background-color: var(--dark-grey);
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    margin-bottom: 5px;
+    color: var(--gold);
+}
+
+.header p {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    color: #bbb;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #444;
+    color: white;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.gold-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--gold);
+    color: var(--black);
+    border: 1px solid var(--gold);
+    font-weight: bold;
+    letter-spacing: 2px; 
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s ease; 
+    text-transform: uppercase;
+    border-radius: 2px;
+}
+
+.gold-btn:hover {
+    background-color: transparent;
+    color: var(--gold);          
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4); 
+}
+
+.error-box {
+    display: none;
+    background: rgba(255, 77, 77, 0.1);
+    color: var(--error);
+    padding: 10px;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+    border-left: 3px solid var(--error);
+}
+
+.hidden {
+    display: none !important;
+}
+/* --- TOP BAR NAVIGATION (REPLACES SIDEBAR) --- */
+.dashboard-wrapper {
+    display: block; 
+    width: 100vw;
+    height: 100vh;
+    background: #050505;
+}
+
+.sidebar {
+    width: 100%; 
+    height: auto;
+    background: #0a0a0a;
+    border-right: none;
+    border-bottom: 1px solid #1a1a1a; 
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    box-sizing: border-box;
+}
+
+.sidebar-brand {
+    padding: 0;
+    margin-right: 40px;
+    font-size: 1.1rem;
+}
+
+/* Container for nav links to separate them from the brand/logout */
+.sidebar-nav {
+    display: flex;
+    gap: 20px; 
+}
+
+.nav-item {
+    padding: 10px 5px;
+    color: #888;
+    text-decoration: none;
+    font-size: 0.75rem; 
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* The White Underline Effect */
+.nav-item:hover, .nav-item.active {
+    color: #fff;
+    background: transparent; 
+    border-left: none;        
+}
+
+.nav-item.active::after, .nav-item:hover::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #fff; 
+}
+
+/* Logout button specific styling */
+.logout-btn {
+    background-color: #d4af37; 
+    color: #000;               
+    border: 1px solid #d4af37;
+    padding: 10px 25px;
+    font-weight: 800;          
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: auto;      
+    border-radius: 2px;        
+}
+
+.logout-btn:hover {
+    background-color: transparent; 
+    color: #d4af37;               
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.3); 
+}
+
+.content-header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.header-logo-container {
+    height: 50px; 
+    width: auto;
+    display: flex;
+    align-items: center;
+}
+
+.header-logo {
+    height: 100%; 
+    width: auto;  
+}
